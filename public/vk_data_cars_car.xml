@@ -8,11 +8,11 @@
       <folder_id>Land Cruiser Prado, 250 Series</folder_id>
       <year>2026</year>
       <vin>JTEARCAJ6TK056581</vin>
-      <price>12490000</price>
-      <sale_price>11990000</sale_price>
+      <price>11800000</price>
+      <sale_price>11500000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>500000</max_benefit>
+      <max_benefit>300000</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -45,11 +45,11 @@
       <folder_id>RX, V</folder_id>
       <year>2026</year>
       <vin>JTJCPMJA2T2026564</vin>
-      <price>7990000</price>
-      <sale_price>7790000</sale_price>
+      <price>7850000</price>
+      <sale_price>7600000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>200000</max_benefit>
+      <max_benefit>250000</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -102,11 +102,11 @@
       <folder_id>RX, V</folder_id>
       <year>2026</year>
       <vin>JTJCPMJA7T2026981</vin>
-      <price>7990000</price>
-      <sale_price>7790000</sale_price>
+      <price>7800000</price>
+      <sale_price>7550000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>200000</max_benefit>
+      <max_benefit>250000</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -180,6 +180,8 @@
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/9/full.webp?v=6975f81e0352</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/10/full.webp?v=f464446077cf</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/11/full.webp?v=70912e2bc7e1</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/12/full.webp?v=4b8b066a32cd</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/13/full.webp?v=2a3e62241f2d</image>
       </images>
     </car>
     <car>
@@ -211,6 +213,8 @@
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/9/full.webp?v=d62686f7204e</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/10/full.webp?v=1a0f9531a357</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/11/full.webp?v=162ea0305317</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/12/full.webp?v=78a0158bb64e</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/13/full.webp?v=aac5d664701a</image>
       </images>
     </car>
     <car>
@@ -242,6 +246,8 @@
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/9/full.webp?v=668c3759380a</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/10/full.webp?v=27d80ca65136</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/11/full.webp?v=933a69812fd5</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/12/full.webp?v=c186adeb9f4c</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/13/full.webp?v=e52218e8f0f6</image>
       </images>
     </car>
     <car>
