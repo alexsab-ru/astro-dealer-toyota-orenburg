@@ -184,6 +184,8 @@
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/13/full.webp?v=2a3e62241f2d</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/14/full.webp?v=3b467033bf9c</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/15/full.webp?v=89ce64882f74</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/16/full.webp?v=778444905cd2</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/17/full.webp?v=9967c8360ffe</image>
       </images>
     </car>
     <car>
@@ -219,6 +221,8 @@
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/13/full.webp?v=aac5d664701a</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/14/full.webp?v=266b3588f82d</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/15/full.webp?v=d3e5473aa818</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/16/full.webp?v=a74423fccb22</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/17/full.webp?v=65069f4d6cea</image>
       </images>
     </car>
     <car>
@@ -254,6 +258,8 @@
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/13/full.webp?v=e52218e8f0f6</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/14/full.webp?v=a6ebf579280b</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/15/full.webp?v=4629cefd0483</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/16/full.webp?v=386e768b5326</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/17/full.webp?v=644f69014880</image>
       </images>
     </car>
     <car>
@@ -293,42 +299,6 @@
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBFXT3010652/17/full.webp?v=d0172354af09</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBFXT3010652/18/full.webp?v=cac0ba072231</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBFXT3010652/19/full.webp?v=1acedbe245c4</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>LVGEU76A7TG061356</unique_id>
-      <url>https://cars.toyotaorenburg.ru/cars/toyota-highlander-iv-xu70-20-at-248-hp-4wd-premium-wind-chill-pearl-2026/</url>
-      <mark_id>Toyota</mark_id>
-      <folder_id>Highlander, IV (XU70)</folder_id>
-      <year>2026</year>
-      <vin>LVGEU76A7TG061356</vin>
-      <price>5850000</price>
-      <sale_price>5650000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>200000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Toyota Highlander, IV (XU70), Premium, 2.0 AT (248 л.с.) 4WD, 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061356/0/full.webp?v=413426f3dfc9</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061356/1/full.webp?v=ca8ccc9c3d39</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061356/2/full.webp?v=df81eb41abdf</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061356/3/full.webp?v=8c64300a9768</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061356/4/full.webp?v=38f2066f8a7c</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061356/5/full.webp?v=71b3ba220f25</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061356/6/full.webp?v=46bee93da560</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061356/7/full.webp?v=04c7061b8490</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061356/8/full.webp?v=9a4482e97fa5</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061356/9/full.webp?v=b116666c4919</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061356/10/full.webp?v=f1ffcec822d7</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061356/11/full.webp?v=0a2786468bc2</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061356/12/full.webp?v=b9d0306cd3f5</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061356/13/full.webp?v=1a4a0728d7e3</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061356/14/full.webp?v=414029b4c113</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061356/15/full.webp?v=66cfa8cf1ed7</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061356/16/full.webp?v=178e384d7e12</image>
       </images>
     </car>
   </cars>
