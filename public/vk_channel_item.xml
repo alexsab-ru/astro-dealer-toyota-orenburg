@@ -82,8 +82,8 @@
     <title>Toyota RAV4, VI (XA60) Luxury 2026</title>
     <image_link>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/0/full.webp?v=edd8afeb64a3</image_link>
     <price>4680000 RUB</price>
-    <sale_price>4480000 RUB</sale_price>
-    <min_price>4480000 RUB</min_price>
+    <sale_price>4280000 RUB</sale_price>
+    <min_price>4280000 RUB</min_price>
     <max_price>4680000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г.</description>
@@ -106,8 +106,8 @@
     <title>Toyota RAV4, VI (XA60) Luxury 2026</title>
     <image_link>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/0/full.webp?v=236ba4317813</image_link>
     <price>4680000 RUB</price>
-    <sale_price>4480000 RUB</sale_price>
-    <min_price>4480000 RUB</min_price>
+    <sale_price>4280000 RUB</sale_price>
+    <min_price>4280000 RUB</min_price>
     <max_price>4680000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г.</description>
@@ -130,8 +130,8 @@
     <title>Toyota RAV4, VI (XA60) Luxury 2026</title>
     <image_link>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/0/full.webp?v=910902a0bc93</image_link>
     <price>4680000 RUB</price>
-    <sale_price>4480000 RUB</sale_price>
-    <min_price>4480000 RUB</min_price>
+    <sale_price>4280000 RUB</sale_price>
+    <min_price>4280000 RUB</min_price>
     <max_price>4680000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г.</description>
@@ -154,8 +154,8 @@
     <title>Toyota RAV4, VI (XA60) Luxury 2026</title>
     <image_link>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBFXT3010652/0/full.webp?v=bddd28a43732</image_link>
     <price>4680000 RUB</price>
-    <sale_price>4480000 RUB</sale_price>
-    <min_price>4480000 RUB</min_price>
+    <sale_price>4280000 RUB</sale_price>
+    <min_price>4280000 RUB</min_price>
     <max_price>4680000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г.</description>
@@ -166,6 +166,30 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>LFMJBFBFXT3010652</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>LVGEU76A7TG061731</id>
+    <link>https://cars.toyotaorenburg.ru/cars/toyota-highlander-iv-xu70-20-at-248-hp-4wd-premium-midnight-black-metallic-2026/</link>
+    <brand>Toyota</brand>
+    <model>Highlander, IV (XU70)</model>
+    <year>2026</year>
+    <title>Toyota Highlander, IV (XU70) Premium 2026</title>
+    <image_link>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061731/5/full.webp?v=47b27a1486e9</image_link>
+    <price>5750000 RUB</price>
+    <sale_price>5450000 RUB</sale_price>
+    <min_price>5450000 RUB</min_price>
+    <max_price>5750000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Toyota Highlander, IV (XU70), Premium, 2.0 AT (248 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>LVGEU76A7TG061731</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>

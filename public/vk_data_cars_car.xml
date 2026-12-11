@@ -159,10 +159,10 @@
       <year>2026</year>
       <vin>LFMJBFBF5T3018688</vin>
       <price>4680000</price>
-      <sale_price>4480000</sale_price>
+      <sale_price>4280000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>200000</max_benefit>
+      <max_benefit>400000</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -170,9 +170,10 @@
       <images>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/0/full.webp?v=edd8afeb64a3</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/1/full.webp?v=281b2f038a28</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/2/full.webp?v=de1131c1aa3e</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/3/full.webp?v=2756b95651c6</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/4/full.webp?v=58f56aad3751</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/5/full.webp?v=60d4596f3fec</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/5/full.webp?v=146ca5998f66</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/6/full.webp?v=2d4a503e0ae3</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/7/full.webp?v=de7fa6f63963</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/8/full.webp?v=20533b043c7a</image>
@@ -197,10 +198,10 @@
       <year>2026</year>
       <vin>LFMJBFBF7T3018708</vin>
       <price>4680000</price>
-      <sale_price>4480000</sale_price>
+      <sale_price>4280000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>200000</max_benefit>
+      <max_benefit>400000</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -226,6 +227,8 @@
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/17/full.webp?v=65069f4d6cea</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/18/full.webp?v=c5fba570a526</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/19/full.webp?v=60186ef41cf6</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/22/full.webp?v=941ef4f47b97</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/23/full.webp?v=090f1c78fc8c</image>
       </images>
     </car>
     <car>
@@ -236,10 +239,10 @@
       <year>2026</year>
       <vin>LFMJBFBF8T3017132</vin>
       <price>4680000</price>
-      <sale_price>4480000</sale_price>
+      <sale_price>4280000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>200000</max_benefit>
+      <max_benefit>400000</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -275,10 +278,10 @@
       <year>2026</year>
       <vin>LFMJBFBFXT3010652</vin>
       <price>4680000</price>
-      <sale_price>4480000</sale_price>
+      <sale_price>4280000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>200000</max_benefit>
+      <max_benefit>400000</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -304,6 +307,27 @@
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBFXT3010652/17/full.webp?v=d0172354af09</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBFXT3010652/18/full.webp?v=cac0ba072231</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBFXT3010652/19/full.webp?v=1acedbe245c4</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>LVGEU76A7TG061731</unique_id>
+      <url>https://cars.toyotaorenburg.ru/cars/toyota-highlander-iv-xu70-20-at-248-hp-4wd-premium-midnight-black-metallic-2026/</url>
+      <mark_id>Toyota</mark_id>
+      <folder_id>Highlander, IV (XU70)</folder_id>
+      <year>2026</year>
+      <vin>LVGEU76A7TG061731</vin>
+      <price>5750000</price>
+      <sale_price>5450000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>300000</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Toyota Highlander, IV (XU70), Premium, 2.0 AT (248 л.с.) 4WD, 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061731/5/full.webp?v=47b27a1486e9</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061731/6/full.webp?v=33ed2f1569f3</image>
       </images>
     </car>
   </cars>

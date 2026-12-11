@@ -7,6 +7,12 @@
   },
   {
     "brand": "Toyota",
+    "model": "Highlander",
+    "price": 5450000,
+    "benefit": 300000
+  },
+  {
+    "brand": "Toyota",
     "model": "Land Cruiser Prado",
     "price": 11500000,
     "benefit": 300000
@@ -14,7 +20,7 @@
   {
     "brand": "Toyota",
     "model": "RAV4",
-    "price": 4480000,
-    "benefit": 200000
+    "price": 4280000,
+    "benefit": 400000
   }
 ]
