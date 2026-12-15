@@ -2,8 +2,8 @@
   {
     "brand": "Lexus",
     "model": "RX 350",
-    "price": 7890000,
-    "benefit": 500000
+    "price": 7550000,
+    "benefit": 450000
   },
   {
     "brand": "Toyota",
@@ -14,13 +14,13 @@
   {
     "brand": "Toyota",
     "model": "Land Cruiser Prado",
-    "price": 11500000,
+    "price": 11490000,
     "benefit": 300000
   },
   {
     "brand": "Toyota",
     "model": "RAV4",
-    "price": 4280000,
-    "benefit": 400000
+    "price": 4150000,
+    "benefit": 300000
   }
 ]

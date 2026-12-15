@@ -8,8 +8,8 @@
       <folder_id>Land Cruiser Prado, 250 Series</folder_id>
       <year>2026</year>
       <vin>JTEARCAJ6TK056581</vin>
-      <price>11800000</price>
-      <sale_price>11500000</sale_price>
+      <price>11790000</price>
+      <sale_price>11490000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>300000</max_benefit>
@@ -45,11 +45,11 @@
       <folder_id>RX, V</folder_id>
       <year>2026</year>
       <vin>JTJCPMJA2T2026564</vin>
-      <price>8390000</price>
-      <sale_price>7890000</sale_price>
+      <price>8000000</price>
+      <sale_price>7550000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>500000</max_benefit>
+      <max_benefit>450000</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -102,11 +102,11 @@
       <folder_id>RX, V</folder_id>
       <year>2026</year>
       <vin>JTJCPMJA7T2026981</vin>
-      <price>8390000</price>
-      <sale_price>7890000</sale_price>
+      <price>8050000</price>
+      <sale_price>7600000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>500000</max_benefit>
+      <max_benefit>450000</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -158,11 +158,11 @@
       <folder_id>RAV4, VI (XA60)</folder_id>
       <year>2026</year>
       <vin>LFMJBFBF5T3018688</vin>
-      <price>4680000</price>
-      <sale_price>4280000</sale_price>
+      <price>4450000</price>
+      <sale_price>4150000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
+      <max_benefit>300000</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -193,7 +193,9 @@
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/22/full.webp?v=4990e4d8094f</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/23/full.webp?v=bf8551e82816</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/24/full.webp?v=020ce530711c</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/25/full.webp?v=84f5a4f2b37f</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/26/full.webp?v=781f7f570790</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF5T3018688/27/full.webp?v=15680d83b649</image>
       </images>
     </car>
     <car>
@@ -203,11 +205,11 @@
       <folder_id>RAV4, VI (XA60)</folder_id>
       <year>2026</year>
       <vin>LFMJBFBF7T3018708</vin>
-      <price>4680000</price>
-      <sale_price>4280000</sale_price>
+      <price>4450000</price>
+      <sale_price>4150000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
+      <max_benefit>300000</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -241,6 +243,8 @@
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/25/full.webp?v=d091c7caa24d</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/26/full.webp?v=057b59ed704b</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/27/full.webp?v=1e86a5b9149b</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/28/full.webp?v=e43b046fbf2d</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF7T3018708/29/full.webp?v=a73fb66f1b35</image>
       </images>
     </car>
     <car>
@@ -250,11 +254,11 @@
       <folder_id>RAV4, VI (XA60)</folder_id>
       <year>2026</year>
       <vin>LFMJBFBF8T3017132</vin>
-      <price>4680000</price>
-      <sale_price>4280000</sale_price>
+      <price>4450000</price>
+      <sale_price>4150000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
+      <max_benefit>300000</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -290,11 +294,11 @@
       <folder_id>RAV4, VI (XA60)</folder_id>
       <year>2026</year>
       <vin>LFMJBFBFXT3010652</vin>
-      <price>4680000</price>
-      <sale_price>4280000</sale_price>
+      <price>4550000</price>
+      <sale_price>4250000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
+      <max_benefit>300000</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -346,7 +350,9 @@
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061731/4/full.webp?v=55782c27e208</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061731/5/full.webp?v=47b27a1486e9</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061731/6/full.webp?v=33ed2f1569f3</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061731/7/full.webp?v=03fe7bbbcea7</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061731/8/full.webp?v=8aabcc514547</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061731/9/full.webp?v=614ca1085928</image>
       </images>
     </car>
   </cars>
