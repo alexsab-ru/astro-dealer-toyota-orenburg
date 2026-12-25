@@ -229,6 +229,27 @@
       </images>
     </car>
     <car>
+      <unique_id>LVGEU76A0TG064938</unique_id>
+      <url>https://cars.toyotaorenburg.ru/cars/toyota-highlander-iv-xu70-20-at-248-hp-4wd-premium-wind-chill-pearl-2026/</url>
+      <mark_id>Toyota</mark_id>
+      <folder_id>Highlander, IV (XU70)</folder_id>
+      <year>2026</year>
+      <vin>LVGEU76A0TG064938</vin>
+      <price>5650000</price>
+      <sale_price>5450000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>200000</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Toyota Highlander, IV (XU70), Premium, 2.0 AT (248 л.с.) 4WD, 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A0TG064938/0/full.webp?v=e5e858d16a8b</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A0TG064938/1/full.webp?v=b966d932775b</image>
+      </images>
+    </car>
+    <car>
       <unique_id>LVGEU76A7TG061731</unique_id>
       <url>https://cars.toyotaorenburg.ru/cars/toyota-highlander-iv-xu70-20-at-248-hp-4wd-premium-midnight-black-metallic-2026/</url>
       <mark_id>Toyota</mark_id>
@@ -236,10 +257,10 @@
       <year>2026</year>
       <vin>LVGEU76A7TG061731</vin>
       <price>5650000</price>
-      <sale_price>5350000</sale_price>
+      <sale_price>5450000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>300000</max_benefit>
+      <max_benefit>200000</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -262,6 +283,27 @@
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061731/14/full.webp?v=bdfcdb83e542</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061731/15/full.webp?v=d255b9ccf9ee</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A7TG061731/16/full.webp?v=d6cc1253d0d3</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>LVGEU76A8TG065027</unique_id>
+      <url>https://cars.toyotaorenburg.ru/cars/toyota-highlander-iv-xu70-20-at-248-hp-4wd-premium-wind-chill-pearl-2026/</url>
+      <mark_id>Toyota</mark_id>
+      <folder_id>Highlander, IV (XU70)</folder_id>
+      <year>2026</year>
+      <vin>LVGEU76A8TG065027</vin>
+      <price>5650000</price>
+      <sale_price>5450000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>200000</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Toyota Highlander, IV (XU70), Premium, 2.0 AT (248 л.с.) 4WD, 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A8TG065027/0/full.webp?v=80ef892a83d0</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A8TG065027/1/full.webp?v=7a289272fb11</image>
       </images>
     </car>
   </cars>
