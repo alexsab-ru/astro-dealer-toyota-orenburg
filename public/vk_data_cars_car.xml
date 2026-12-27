@@ -9,10 +9,10 @@
       <year>2026</year>
       <vin>JTEARCAJ6TK056581</vin>
       <price>11790000</price>
-      <sale_price>11490000</sale_price>
+      <sale_price>11390000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>300000</max_benefit>
+      <max_benefit>400000</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -102,10 +102,10 @@
       <year>2026</year>
       <vin>LFMJBFBF7T3018708</vin>
       <price>4450000</price>
-      <sale_price>4150000</sale_price>
+      <sale_price>4100000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>300000</max_benefit>
+      <max_benefit>350000</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -157,10 +157,10 @@
       <year>2026</year>
       <vin>LFMJBFBF8T3017132</vin>
       <price>4450000</price>
-      <sale_price>4150000</sale_price>
+      <sale_price>4100000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>300000</max_benefit>
+      <max_benefit>350000</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -197,10 +197,10 @@
       <year>2026</year>
       <vin>LFMJBFBFXT3010652</vin>
       <price>4550000</price>
-      <sale_price>4250000</sale_price>
+      <sale_price>4200000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>300000</max_benefit>
+      <max_benefit>350000</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -253,6 +253,8 @@
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A0TG064938/5/full.webp?v=f444fdd0ba0e</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A0TG064938/6/full.webp?v=a1c36999d6e2</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A0TG064938/7/full.webp?v=2188f4507fa8</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A0TG064938/8/full.webp?v=6cdf64a0607c</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A0TG064938/9/full.webp?v=077b1a0c2fa0</image>
       </images>
     </car>
     <car>
@@ -263,10 +265,10 @@
       <year>2026</year>
       <vin>LVGEU76A7TG061731</vin>
       <price>5650000</price>
-      <sale_price>5450000</sale_price>
+      <sale_price>5350000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>200000</max_benefit>
+      <max_benefit>300000</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -316,6 +318,8 @@
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A8TG065027/5/full.webp?v=8781a36fddcd</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A8TG065027/6/full.webp?v=e9db8da47019</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A8TG065027/7/full.webp?v=7f7fa565299b</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A8TG065027/8/full.webp?v=a01320327d51</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A8TG065027/9/full.webp?v=3933afe9c378</image>
       </images>
     </car>
   </cars>
