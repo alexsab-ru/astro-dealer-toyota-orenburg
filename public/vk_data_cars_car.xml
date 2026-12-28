@@ -102,10 +102,10 @@
       <year>2026</year>
       <vin>LFMJBFBF7T3018708</vin>
       <price>4450000</price>
-      <sale_price>4100000</sale_price>
+      <sale_price>4150000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>350000</max_benefit>
+      <max_benefit>300000</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -150,46 +150,6 @@
       </images>
     </car>
     <car>
-      <unique_id>LFMJBFBF8T3017132</unique_id>
-      <url>https://cars.toyotaorenburg.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-white-2026/</url>
-      <mark_id>Toyota</mark_id>
-      <folder_id>RAV4, VI (XA60)</folder_id>
-      <year>2026</year>
-      <vin>LFMJBFBF8T3017132</vin>
-      <price>4450000</price>
-      <sale_price>4100000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>350000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/0/full.webp?v=910902a0bc93</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/1/full.webp?v=c9468f56dcfa</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/2/full.webp?v=e58235974fb9</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/3/full.webp?v=68b104c9de53</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/4/full.webp?v=112f09a8a97f</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/5/full.webp?v=be188c82b4a9</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/6/full.webp?v=d9007af5bede</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/7/full.webp?v=c63c73d7677d</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/8/full.webp?v=63c449fc728d</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/9/full.webp?v=668c3759380a</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/10/full.webp?v=27d80ca65136</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/11/full.webp?v=933a69812fd5</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/12/full.webp?v=c186adeb9f4c</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/13/full.webp?v=e52218e8f0f6</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/14/full.webp?v=a6ebf579280b</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/15/full.webp?v=4629cefd0483</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/16/full.webp?v=386e768b5326</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/17/full.webp?v=644f69014880</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/18/full.webp?v=e2810a7ad452</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/19/full.webp?v=93f641c6243d</image>
-        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LFMJBFBF8T3017132/20/full.webp?v=b96f3236064a</image>
-      </images>
-    </car>
-    <car>
       <unique_id>LFMJBFBFXT3010652</unique_id>
       <url>https://cars.toyotaorenburg.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-white-2026/</url>
       <mark_id>Toyota</mark_id>
@@ -197,10 +157,10 @@
       <year>2026</year>
       <vin>LFMJBFBFXT3010652</vin>
       <price>4550000</price>
-      <sale_price>4200000</sale_price>
+      <sale_price>4250000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>350000</max_benefit>
+      <max_benefit>300000</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -325,6 +285,8 @@
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A8TG065027/11/full.webp?v=faec33aeb1f0</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A8TG065027/12/full.webp?v=cd936552c730</image>
         <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A8TG065027/13/full.webp?v=61701852474e</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A8TG065027/14/full.webp?v=6a9434b6c0ad</image>
+        <image>https://img.upspace.ru/cars/cars.toyotaorenburg.ru/new/LVGEU76A8TG065027/15/full.webp?v=4517e5515daf</image>
       </images>
     </car>
   </cars>
